@@ -1,4 +1,4 @@
-// kessel-karte v1.0.0
+// kessel-karte v1.0.1
 // Einzeln installierbares Modul (Home Assistant Marketplace / HACS, Kategorie Dashboard).
 window.customCards = window.customCards || [];
 window.customCardFeatures = window.customCardFeatures || [];
@@ -402,7 +402,7 @@ class KesselKarte extends HTMLElement {
 
 if (!customElements.get(TYPE11)) customElements.define(TYPE11, KesselKarte);
 if (!window.customCards.some((c) => c.type === TYPE11)) {
-  window.customCards.push({ type: TYPE11, name: "Kessel-Karte", description: "Kessel mit Feuer je nach Zustand, Kesseltemperatur, Sollwert und Tagesstatistik" });
+  window.customCards.push({ type: TYPE11, name: "Kessel-Karte", description: "Kessel mit Feuer je nach Zustand, Kesseltemperatur, Sollwert und Tagesstatistik", preview: true });
 }
 }
 
